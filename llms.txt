@@ -1,0 +1,21 @@
+# Work at the Page transition
+
+Does the entropy correction near a half cut have an operational work distribution in one finite isolated sample?
+
+Near an equal cut of a fixed-excitation Haar state, a single state-dependent local unitary attains every positive two-measurement work tail of a rectified shifted Gaussian at scale √n, while subexponential circuits miss every such tail.
+
+Fixed density p strictly between zero and half, cyclic local controls on m=n/2+O(√n) spins, state known, no ancillary entropy sink.
+
+## Reader routes
+
+- [Overview](README.md) gives the physical question and consequence.
+- [Science guide](science/README.md) orders the definitions, statements and proofs.
+- [Learning map](learning/README.md) connects the source to 30 milestones.
+- [Primary comparisons](references/README.md) separates prior results and contributions.
+- [Finite check](verification/README.md) specifies reproducible tests and limits.
+
+## Scientific questions in order
+
+1. [Work probabilities in a single realization](science/sectors.md)
+2. [One unitary for all positive thresholds](science/assignment.md)
+3. [The price of knowing the state in usable coordinates](science/circuits.md)
